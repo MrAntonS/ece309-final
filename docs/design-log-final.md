@@ -3,7 +3,7 @@
 **Author:** Anton Saenko  
 **P2 code:** My Project 2 code, carried forward from my Project 3 repository.  
 **P3 code:** My Project 3 code, carried forward unchanged.  
-**Tools used:** Linux CMake/C++ toolchain with AddressSanitizer and UndefinedBehaviorSanitizer for building and testing. All timing results below were measured from the compiled test executable on the development system.
+**Tools used:** No AI assistant was used. Linux CMake/C++ toolchain with AddressSanitizer and UndefinedBehaviorSanitizer for building and testing. All timing results below were measured from the compiled test executable on the development system.
 
 ## 1. LRU cache: pointer operations and O(1) behavior
 
